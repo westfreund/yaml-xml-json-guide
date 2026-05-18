@@ -1,0 +1,209 @@
+{
+  "projekt": {
+    "name": "DataConverter Pro",
+    "version": "2.5.3",
+    "status": "aktiv",
+    "erstellt": "2024-01-15",
+    "letztes_update": "2026-05-18T14:30:00Z",
+    "beschreibung": "Ein umfassendes Tool zur Konvertierung zwischen\nverschiedenen Datenformaten wie YAML, JSON und XML.\nUnterstützt komplexe Datenstrukturen und Validierung.\n",
+    "metadaten": {
+      "lizenz": "MIT",
+      "repository": "https://github.com/example/dataconverter",
+      "homepage": "https://dataconverter.example.com",
+      "downloads": 1500000,
+      "bewertung": 4.7,
+      "open_source": true
+    },
+    "entwickler": {
+      "hauptentwickler": {
+        "name": "Maria Müller",
+        "email": "maria@example.com",
+        "rolle": "Lead Developer",
+        "seit": "2024-01-15",
+        "standort": {
+          "stadt": "Berlin",
+          "land": "Deutschland",
+          "zeitzone": "Europe/Berlin"
+        }
+      },
+      "team": [
+        {
+          "name": "Hans Schmidt",
+          "email": "hans@example.com",
+          "rolle": "Backend Developer",
+          "fähigkeiten": ["Python", "Go", "Rust"],
+          "vollzeit": true
+        },
+        {
+          "name": "Anna Weber",
+          "email": "anna@example.com",
+          "rolle": "Frontend Developer",
+          "fähigkeiten": ["JavaScript", "TypeScript", "React"],
+          "vollzeit": true
+        },
+        {
+          "name": "Tom Klein",
+          "email": "tom@example.com",
+          "rolle": "DevOps Engineer",
+          "fähigkeiten": ["Docker", "Kubernetes", "Terraform"],
+          "vollzeit": false
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Multi-Format-Konvertierung",
+        "beschreibung": "Konvertierung zwischen YAML, JSON und XML",
+        "priorität": "hoch",
+        "status": "implementiert",
+        "seit_version": "1.0.0"
+      },
+      {
+        "name": "Schema-Validierung",
+        "beschreibung": "Validierung gegen JSON Schema und XSD",
+        "priorität": "hoch",
+        "status": "implementiert",
+        "seit_version": "1.5.0"
+      },
+      {
+        "name": "Batch-Verarbeitung",
+        "beschreibung": "Verarbeitung mehrerer Dateien gleichzeitig",
+        "priorität": "mittel",
+        "status": "implementiert",
+        "seit_version": "2.0.0"
+      },
+      {
+        "name": "CLI-Interface",
+        "beschreibung": "Kommandozeilen-Tool für Automatisierung",
+        "priorität": "mittel",
+        "status": "implementiert",
+        "seit_version": "2.2.0"
+      },
+      {
+        "name": "Web-API",
+        "beschreibung": "REST API für Integration",
+        "priorität": "niedrig",
+        "status": "geplant",
+        "seit_version": null
+      }
+    ],
+    "unterstützte_formate": {
+      "eingabe": ["yaml", "yml", "json", "xml"],
+      "ausgabe": ["yaml", "yml", "json", "xml", "toml", "csv"]
+    },
+    "abhängigkeiten": {
+      "produktion": {
+        "pyyaml": {
+          "version": ">=6.0",
+          "zweck": "YAML-Parsing"
+        },
+        "lxml": {
+          "version": ">=4.9",
+          "zweck": "XML-Verarbeitung"
+        }
+      },
+      "entwicklung": {
+        "pytest": {
+          "version": ">=7.0",
+          "zweck": "Testing"
+        },
+        "black": {
+          "version": ">=23.0",
+          "zweck": "Code-Formatierung"
+        },
+        "mypy": {
+          "version": ">=1.0",
+          "zweck": "Type-Checking"
+        }
+      }
+    },
+    "statistiken": {
+      "zeilen_code": 15420,
+      "test_abdeckung": 95.5,
+      "bugs_offen": 12,
+      "bugs_geschlossen": 347,
+      "pull_requests": 89,
+      "contributors": 23,
+      "stars": 4521,
+      "forks": 342
+    },
+    "releases": [
+      {
+        "version": "2.5.3",
+        "datum": "2026-05-18",
+        "typ": "patch",
+        "änderungen": [
+          "Bugfix: Fehler beim Parsen verschachtelter XML-Attribute",
+          "Performance: 15% schnelleres JSON-Parsing"
+        ],
+        "breaking_changes": false
+      },
+      {
+        "version": "2.5.0",
+        "datum": "2026-04-10",
+        "typ": "minor",
+        "änderungen": [
+          "Feature: Unterstützung für TOML-Export",
+          "Feature: Verbesserte Fehlerausgabe",
+          "Bugfix: Memory-Leak bei großen Dateien"
+        ],
+        "breaking_changes": false
+      },
+      {
+        "version": "2.0.0",
+        "datum": "2025-12-01",
+        "typ": "major",
+        "änderungen": [
+          "Breaking: Neue API-Struktur",
+          "Feature: Batch-Verarbeitung",
+          "Feature: Plugin-System"
+        ],
+        "breaking_changes": true
+      }
+    ],
+    "konfiguration": {
+      "standard": {
+        "ausgabe_format": "json",
+        "einrückung": 2,
+        "sortiere_schlüssel": false,
+        "validierung": true
+      },
+      "erweitert": {
+        "max_dateigröße": 104857600,
+        "timeout": 30,
+        "parallele_jobs": 4,
+        "cache_aktiviert": true,
+        "cache_größe": 1000,
+        "logging": {
+          "level": "info",
+          "datei": "logs/converter.log",
+          "rotation": "täglich",
+          "behalte_tage": 30
+        }
+      }
+    },
+    "beispiele": {
+      "einfach": "converter --input data.yaml --output data.json\n",
+      "mit_optionen": "converter --input data.yaml --output data.json --indent 4 --validate\n",
+      "batch": "converter --input-dir ./yaml-files --output-dir ./json-files --format json\n"
+    },
+    "kontakt": {
+      "support_email": "support@dataconverter.example.com",
+      "bug_reports": "https://github.com/example/dataconverter/issues",
+      "diskussionen": "https://github.com/example/dataconverter/discussions",
+      "twitter": "@dataconverter"
+    },
+    "lizenzen": [
+      {
+        "komponente": "PyYAML",
+        "lizenz": "MIT",
+        "url": "https://github.com/yaml/pyyaml"
+      },
+      {
+        "komponente": "lxml",
+        "lizenz": "BSD-3-Clause",
+        "url": "https://github.com/lxml/lxml"
+      }
+    ]
+  }
+}

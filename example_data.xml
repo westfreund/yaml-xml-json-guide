@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Komplexes Beispiel-Datenset für YAML, JSON und XML -->
+<projekt>
+  <name>DataConverter Pro</name>
+  <version>2.5.3</version>
+  <status>aktiv</status>
+  <erstellt>2024-01-15</erstellt>
+  <letztes_update>2026-05-18T14:30:00Z</letztes_update>
+  
+  <beschreibung>
+Ein umfassendes Tool zur Konvertierung zwischen
+verschiedenen Datenformaten wie YAML, JSON und XML.
+Unterstützt komplexe Datenstrukturen und Validierung.
+  </beschreibung>
+  
+  <metadaten>
+    <lizenz>MIT</lizenz>
+    <repository>https://github.com/example/dataconverter</repository>
+    <homepage>https://dataconverter.example.com</homepage>
+    <downloads>1500000</downloads>
+    <bewertung>4.7</bewertung>
+    <open_source>true</open_source>
+  </metadaten>
+  
+  <entwickler>
+    <hauptentwickler>
+      <name>Maria Müller</name>
+      <email>maria@example.com</email>
+      <rolle>Lead Developer</rolle>
+      <seit>2024-01-15</seit>
+      <standort>
+        <stadt>Berlin</stadt>
+        <land>Deutschland</land>
+        <zeitzone>Europe/Berlin</zeitzone>
+      </standort>
+    </hauptentwickler>
+    
+    <team>
+      <mitglied>
+        <name>Hans Schmidt</name>
+        <email>hans@example.com</email>
+        <rolle>Backend Developer</rolle>
+        <fähigkeiten>
+          <skill>Python</skill>
+          <skill>Go</skill>
+          <skill>Rust</skill>
+        </fähigkeiten>
+        <vollzeit>true</vollzeit>
+      </mitglied>
+      
+      <mitglied>
+        <name>Anna Weber</name>
+        <email>anna@example.com</email>
+        <rolle>Frontend Developer</rolle>
+        <fähigkeiten>
+          <skill>JavaScript</skill>
+          <skill>TypeScript</skill>
+          <skill>React</skill>
+        </fähigkeiten>
+        <vollzeit>true</vollzeit>
+      </mitglied>
+      
+      <mitglied>
+        <name>Tom Klein</name>
+        <email>tom@example.com</email>
+        <rolle>DevOps Engineer</rolle>
+        <fähigkeiten>
+          <skill>Docker</skill>
+          <skill>Kubernetes</skill>
+          <skill>Terraform</skill>
+        </fähigkeiten>
+        <vollzeit>false</vollzeit>
+      </mitglied>
+    </team>
+  </entwickler>
+  
+  <features>
+    <feature>
+      <name>Multi-Format-Konvertierung</name>
+      <beschreibung>Konvertierung zwischen YAML, JSON und XML</beschreibung>
+      <priorität>hoch</priorität>
+      <status>implementiert</status>
+      <seit_version>1.0.0</seit_version>
+    </feature>
+    
+    <feature>
+      <name>Schema-Validierung</name>
+      <beschreibung>Validierung gegen JSON Schema und XSD</beschreibung>
+      <priorität>hoch</priorität>
+      <status>implementiert</status>
+      <seit_version>1.5.0</seit_version>
+    </feature>
+    
+    <feature>
+      <name>Batch-Verarbeitung</name>
+      <beschreibung>Verarbeitung mehrerer Dateien gleichzeitig</beschreibung>
+      <priorität>mittel</priorität>
+      <status>implementiert</status>
+      <seit_version>2.0.0</seit_version>
+    </feature>
+    
+    <feature>
+      <name>CLI-Interface</name>
+      <beschreibung>Kommandozeilen-Tool für Automatisierung</beschreibung>
+      <priorität>mittel</priorität>
+      <status>implementiert</status>
+      <seit_version>2.2.0</seit_version>
+    </feature>
+    
+    <feature>
+      <name>Web-API</name>
+      <beschreibung>REST API für Integration</beschreibung>
+      <priorität>niedrig</priorität>
+      <status>geplant</status>
+      <seit_version/>
+    </feature>
+  </features>
+  
+  <unterstützte_formate>
+    <eingabe>
+      <format>yaml</format>
+      <format>yml</format>
+      <format>json</format>
+      <format>xml</format>
+    </eingabe>
+    <ausgabe>
+      <format>yaml</format>
+      <format>yml</format>
+      <format>json</format>
+      <format>xml</format>
+      <format>toml</format>
+      <format>csv</format>
+    </ausgabe>
+  </unterstützte_formate>
+  
+  <abhängigkeiten>
+    <produktion>
+      <pyyaml>
+        <version>&gt;=6.0</version>
+        <zweck>YAML-Parsing</zweck>
+      </pyyaml>
+      <lxml>
+        <version>&gt;=4.9</version>
+        <zweck>XML-Verarbeitung</zweck>
+      </lxml>
+    </produktion>
+    
+    <entwicklung>
+      <pytest>
+        <version>&gt;=7.0</version>
+        <zweck>Testing</zweck>
+      </pytest>
+      <black>
+        <version>&gt;=23.0</version>
+        <zweck>Code-Formatierung</zweck>
+      </black>
+      <mypy>
+        <version>&gt;=1.0</version>
+        <zweck>Type-Checking</zweck>
+      </mypy>
+    </entwicklung>
+  </abhängigkeiten>
+  
+  <statistiken>
+    <zeilen_code>15420</zeilen_code>
+    <test_abdeckung>95.5</test_abdeckung>
+    <bugs_offen>12</bugs_offen>
+    <bugs_geschlossen>347</bugs_geschlossen>
+    <pull_requests>89</pull_requests>
+    <contributors>23</contributors>
+    <stars>4521</stars>
+    <forks>342</forks>
+  </statistiken>
+  
+  <releases>
+    <release>
+      <version>2.5.3</version>
+      <datum>2026-05-18</datum>
+      <typ>patch</typ>
+      <änderungen>
+        <änderung>Bugfix: Fehler beim Parsen verschachtelter XML-Attribute</änderung>
+        <änderung>Performance: 15% schnelleres JSON-Parsing</änderung>
+      </änderungen>
+      <breaking_changes>false</breaking_changes>
+    </release>
+    
+    <release>
+      <version>2.5.0</version>
+      <datum>2026-04-10</datum>
+      <typ>minor</typ>
+      <änderungen>
+        <änderung>Feature: Unterstützung für TOML-Export</änderung>
+        <änderung>Feature: Verbesserte Fehlerausgabe</änderung>
+        <änderung>Bugfix: Memory-Leak bei großen Dateien</änderung>
+      </änderungen>
+      <breaking_changes>false</breaking_changes>
+    </release>
+    
+    <release>
+      <version>2.0.0</version>
+      <datum>2025-12-01</datum>
+      <typ>major</typ>
+      <änderungen>
+        <änderung>Breaking: Neue API-Struktur</änderung>
+        <änderung>Feature: Batch-Verarbeitung</änderung>
+        <änderung>Feature: Plugin-System</änderung>
+      </änderungen>
+      <breaking_changes>true</breaking_changes>
+    </release>
+  </releases>
+  
+  <konfiguration>
+    <standard>
+      <ausgabe_format>json</ausgabe_format>
+      <einrückung>2</einrückung>
+      <sortiere_schlüssel>false</sortiere_schlüssel>
+      <validierung>true</validierung>
+    </standard>
+    
+    <erweitert>
+      <max_dateigröße>104857600</max_dateigröße>
+      <timeout>30</timeout>
+      <parallele_jobs>4</parallele_jobs>
+      <cache_aktiviert>true</cache_aktiviert>
+      <cache_größe>1000</cache_größe>
+      <logging>
+        <level>info</level>
+        <datei>logs/converter.log</datei>
+        <rotation>täglich</rotation>
+        <behalte_tage>30</behalte_tage>
+      </logging>
+    </erweitert>
+  </konfiguration>
+  
+  <beispiele>
+    <einfach>converter --input data.yaml --output data.json</einfach>
+    <mit_optionen>converter --input data.yaml --output data.json --indent 4 --validate</mit_optionen>
+    <batch>converter --input-dir ./yaml-files --output-dir ./json-files --format json</batch>
+  </beispiele>
+  
+  <kontakt>
+    <support_email>support@dataconverter.example.com</support_email>
+    <bug_reports>https://github.com/example/dataconverter/issues</bug_reports>
+    <diskussionen>https://github.com/example/dataconverter/discussions</diskussionen>
+    <twitter>@dataconverter</twitter>
+  </kontakt>
+  
+  <lizenzen>
+    <lizenz_entry>
+      <komponente>PyYAML</komponente>
+      <lizenz>MIT</lizenz>
+      <url>https://github.com/yaml/pyyaml</url>
+    </lizenz_entry>
+    <lizenz_entry>
+      <komponente>lxml</komponente>
+      <lizenz>BSD-3-Clause</lizenz>
+      <url>https://github.com/lxml/lxml</url>
+    </lizenz_entry>
+  </lizenzen>
+</projekt>
